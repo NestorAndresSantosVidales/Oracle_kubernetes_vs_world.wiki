@@ -31,9 +31,71 @@ key_file=<path to your private keyfile> # TODO
 
 Llave privada: https://drive.google.com/file/d/16dA_zaK5eYDbnsH6J9di-Sk9bxPMTD_w/view?usp=sharing
 
+![](https://opengraph.githubassets.com/85c71cd83330f6bcd7de8157e48e93e4638c08133529184d5bf6f482cb3e06cd/oracle/oci-cli)
+
 3. Descarga e instala la herramienta OCI CLI 
 
 Descarga: https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/cliinstall.htm
+
+![](https://www.padok.fr/hubfs/Imported_Blog_Media/kubernetes-sami.jpg)
+
+Ahora vamos a crear la configuración para conectarnos a nuestro Cluster de Kubernetes.
+
+
+4. Una vez instalado ejecuta lo siguiente:
+
+
+ oci setup config
+
+Te va a pedir una nueva configuración de perfil
+
+
+  This command provides a walkthrough of creating a valid CLI config file.
+
+    The following links explain where to find the information required by this
+    script:
+
+    User API Signing Key, OCID and Tenancy OCID:
+
+        https://docs.cloud.oracle.com/Content/API/Concepts/apisigningkey.htm#Other
+
+    Region:
+
+        https://docs.cloud.oracle.com/Content/General/Concepts/regions.htm
+
+    General config documentation:
+
+        https://docs.cloud.oracle.com/Content/API/Concepts/sdkconfig.htm
+
+
+
+Ingresa la siguiente información:
+
+
+Enter a location for your config [C:\Users\Nestor Santos\.oci\config]: **C:\testconfig.txt ** 
+Enter a user OCID: **ocid1.user.oc1..aaaaaaaa5eya2vzrlrqwb5lx3gqcba3bp475lsgnwpjkxrdccl2ksarbb7aq**
+Enter a tenancy OCID: **ocid1.tenancy.oc1..aaaaaaaaoi6b5sxlv4z773boczybqz3h2vspvvru42jysvizl77lky22ijaq**
+Enter a region by index or name(e.g.
+1: af-johannesburg-1, 2: ap-chiyoda-1, 3: ap-chuncheon-1, 4: ap-dcc-canberra-1, 5: ap-hyderabad-1,
+6: ap-ibaraki-1, 7: ap-melbourne-1, 8: ap-mumbai-1, 9: ap-osaka-1, 10: ap-seoul-1,
+11: ap-singapore-1, 12: ap-sydney-1, 13: ap-tokyo-1, 14: ca-montreal-1, 15: ca-toronto-1,
+16: eu-amsterdam-1, 17: eu-dcc-milan-1, 18: eu-frankfurt-1, 19: eu-madrid-1, 20: eu-marseille-1,
+21: eu-milan-1, 22: eu-paris-1, 23: eu-stockholm-1, 24: eu-zurich-1, 25: il-jerusalem-1,
+26: me-abudhabi-1, 27: me-dcc-muscat-1, 28: me-dubai-1, 29: me-jeddah-1, 30: mx-queretaro-1,
+31: sa-santiago-1, 32: sa-saopaulo-1, 33: sa-vinhedo-1, 34: uk-cardiff-1, 35: uk-gov-cardiff-1,
+36: uk-gov-london-1, 37: uk-london-1, 38: us-ashburn-1, 39: us-chicago-1, 40: us-gov-ashburn-1,
+41: us-gov-chicago-1, 42: us-gov-phoenix-1, 43: us-langley-1, 44: us-luke-1, 45: us-phoenix-1,
+46: us-sanjose-1): **38**
+
+Do you want to generate a new API Signing RSA key pair? (If you decline you will be asked to supply the path to an existing key.) [Y/n]: **n**
+Enter the location of your API Signing private key file: **C:\Users\Nestor Santos\Downloads\Kubernetes_Cluster_key.pem** Esta es la ubicación del archivo que descargaste en el paso 2
+
+ Resultado:
+
+
+Fingerprint: e8:02:b2:74:38:c8:25:c1:29:49:5e:0a:53:7a:b9:04
+Config written to C:\testconfig.txt
+
 
 
 
