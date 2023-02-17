@@ -72,7 +72,7 @@ Te va a pedir una nueva configuración de perfil
 * Ingresa la siguiente información:
 
 
-* Enter a location for your config [C:\Users\Nestor Santos\.oci\config]: **C:\testconfig.txt ** 
+* Enter a location for your config [C:\Users\Nestor Santos\.oci\config]: **C:\testconfig.txt ** _Este es la ubicación dónde quieres que se guarde el archivo_
 
 
 * Enter a user OCID: **ocid1.user.oc1..aaaaaaaa5eya2vzrlrqwb5lx3gqcba3bp475lsgnwpjkxrdccl2ksarbb7aq**
@@ -96,7 +96,7 @@ Te va a pedir una nueva configuración de perfil
 
 
 * Do you want to generate a new API Signing RSA key pair? (If you decline you will be asked to supply the path to an existing key.) [Y/n]: **n**
-* Enter the location of your API Signing private key file: **C:\Users\Nestor Santos\Downloads\Kubernetes_Cluster_key.pem** Esta es la ubicación del archivo que descargaste en el paso 2
+* Enter the location of your API Signing private key file: **C:\Users\Nestor Santos\Downloads\Kubernetes_Cluster_key.pem** _Esta es la ubicación del archivo que descargaste en el paso 2_
 
  Resultado:
 
