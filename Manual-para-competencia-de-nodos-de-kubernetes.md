@@ -109,9 +109,9 @@ Config written to C:\testconfig.txt
 ![](https://img.memegenerator.net/instances/65962202.jpg)
 
 
-Para probar si hemos conectado correctamente nuestro OCI CLI con el cluster vamos a ejecutar lo siguiente:
+Para probar si hemos conectado correctamente nuestro OCI CLI con el cluster vamos a ejecutar lo siguiente comando, que nos mostrará la información de nuestro Cluster de kubernetes
 
- oci ce cluster list --compartment-id ocid1.compartment.oc1..aaaaaaaatmwo626q7jugpjmnk6crvyzlrzmglzo7sy5egue67noptjrpknea
+** oci ce cluster list --compartment-id ocid1.compartment.oc1..aaaaaaaatmwo626q7jugpjmnk6crvyzlrzmglzo7sy5egue67noptjrpknea**
 
 
 El resultado debería ser lo siguiente:
@@ -195,8 +195,116 @@ El resultado debería ser lo siguiente:
 		]
 	}
      
+Ahora vamos a sacar la información del nodo existente en el Cluster ejecutando este comando:
+
+**oci ce node-pool list --compartment-id ocid1.compartment.oc1..aaaaaaaatmwo626q7jugpjmnk6crvyzlrzmglzo7sy5egue67noptjrpknea**
+
+El resultado debería ser el siguiente:
 
 
+	{
+	"data": [
+    {
+      "cluster-id": "ocid1.cluster.oc1.iad.aaaaaaaa4o64evfa3xxlijege5fvgpfnybeyevaq46dgqw3jqc4mrg5os2pq",
+      "compartment-id": "ocid1.compartment.oc1..aaaaaaaatmwo626q7jugpjmnk6crvyzlrzmglzo7sy5egue67noptjrpknea",
+      "defined-tags": {},
+      "freeform-tags": {
+        "OKEnodePoolName": "pool1"
+      },
+      "id": "ocid1.nodepool.oc1.iad.aaaaaaaa6gnl6ywxpzza6ump6gapa5cgay6e764f6zcgg6vjqnrwvvz7gdsq",
+      "initial-node-labels": [
+        {
+          "key": "name",
+          "value": "cluster1"
+        }
+      ],
+      "kubernetes-version": "v1.25.4",
+      "lifecycle-details": null,
+      "lifecycle-state": "ACTIVE",
+      "name": "pool1",
+      "node-config-details": {
+        "defined-tags": {},
+        "freeform-tags": {
+          "OKEnodePoolName": "pool1"
+        },
+        "is-pv-encryption-in-transit-enabled": false,
+        "kms-key-id": "",
+        "node-pool-pod-network-option-details": {
+          "cni-type": "FLANNEL_OVERLAY"
+        },
+        "nsg-ids": [],
+        "placement-configs": [
+          {
+            "availability-domain": "IAfA:US-ASHBURN-AD-1",
+            "capacity-reservation-id": null,
+            "fault-domains": null,
+            "subnet-id": "ocid1.subnet.oc1.iad.aaaaaaaahm4kys5othuwpc24y6tb6tmrm3f5v7ylzeeb7ud4ai3iiuj4s33a"
+          },
+          {
+            "availability-domain": "IAfA:US-ASHBURN-AD-2",
+            "capacity-reservation-id": null,
+            "fault-domains": null,
+            "subnet-id": "ocid1.subnet.oc1.iad.aaaaaaaahm4kys5othuwpc24y6tb6tmrm3f5v7ylzeeb7ud4ai3iiuj4s33a"
+          },
+          {
+            "availability-domain": "IAfA:US-ASHBURN-AD-3",
+            "capacity-reservation-id": null,
+            "fault-domains": null,
+            "subnet-id": "ocid1.subnet.oc1.iad.aaaaaaaahm4kys5othuwpc24y6tb6tmrm3f5v7ylzeeb7ud4ai3iiuj4s33a"
+          }
+        ],
+        "size": 3
+      },
+      "node-eviction-node-pool-settings": {
+        "eviction-grace-duration": "PT1H",
+        "is-force-delete-after-grace-duration": null
+      },
+      "node-image-id": "ocid1.image.oc1.iad.aaaaaaaanv2ck2dnx6tqapiw5uaaxsppsbruygzn22h5hqteljb5anqflkca",
+      "node-image-name": "Oracle-Linux-8.6-2022.12.15-0-OKE-1.25.4-543",
+      "node-shape": "VM.Standard.E3.Flex",
+      "node-shape-config": {
+        "memory-in-gbs": 16.0,
+        "ocpus": 1.0
+      },
+      "node-source": {
+        "image-id": "ocid1.image.oc1.iad.aaaaaaaanv2ck2dnx6tqapiw5uaaxsppsbruygzn22h5hqteljb5anqflkca",
+        "source-name": "Oracle-Linux-8.6-2022.12.15-0-OKE-1.25.4-543",
+        "source-type": "IMAGE"
+      },
+      "node-source-details": {
+        "boot-volume-size-in-gbs": null,
+        "image-id": "ocid1.image.oc1.iad.aaaaaaaanv2ck2dnx6tqapiw5uaaxsppsbruygzn22h5hqteljb5anqflkca",
+        "source-type": "IMAGE"
+      },
+      "quantity-per-subnet": 0,
+      "ssh-public-key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC8wnskF/nOneJblNN7RjDZ36qadOhdOrBoyBbnVRfFdEXP8c1yb9XVWsQzjxv9q6ziKPJJtjJKSFalWvmXGtVmeAjCPKC+4pdmFv+UK7yjZ4lZyHT1eNUdkc8LIknOCjIXCDRRfPOBnvvFIeeN1BtCkTJ85iDTKhuKD3+4pQOjU49NUffUDudTDFdLF3n6xWbgwNi5QouAOvrbyQRmLOKP+WSS89ch0sHqA6o3N0K46guHWet2jes3M2s48okagjcrI6xIB1nyArCcsPNS4XZ4KqHrjrkcBuxjpLj2KdAoTPvIEG6vKkGGG0haEQyHawkfFzrydEUUwzkYyt2sipj/ ssh-key-2023-02-17",
+      "subnet-ids": [
+        "ocid1.subnet.oc1.iad.aaaaaaaahm4kys5othuwpc24y6tb6tmrm3f5v7ylzeeb7ud4ai3iiuj4s33a"
+      ],
+      "system-tags": null
+    }
+	]
+	}	
+
+
+
+
+![](https://media.makeameme.org/created/brace-yourselves-the-gk35e0.jpg)
+
+Ahora que ya tienes toda la información, solo queda crear el nuevo Pool de nodos usando la siguiente documentación y los resultados que se dieron de la ejecución de los 2 comandos anteriores:
+
+export compartment_id=<substitute-value-of-compartment_id> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-compartment-id
+    export kubernetes_version=<substitute-value-of-kubernetes_version> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-kubernetes-version
+    export name=<substitute-value-of-name> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-name
+    export vcn_id=<substitute-value-of-vcn_id> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-vcn-id
+    export node_shape=<substitute-value-of-node_shape> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/node-pool/create.html#cmdoption-node-shape
+
+    cluster_id=$(oci ce cluster create --compartment-id $compartment_id --kubernetes-version $kubernetes_version --name $name --vcn-id $vcn_id --query data.id --raw-output)
+
+
+Comando:
+
+**    oci ce node-pool create --cluster-id $cluster_id --compartment-id $compartment_id --name $name --node-shape $node_shape**
 
 
 
