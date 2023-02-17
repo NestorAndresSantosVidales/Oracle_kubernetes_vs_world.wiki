@@ -116,8 +116,8 @@ Para probar si hemos conectado correctamente nuestro OCI CLI con el cluster vamo
 
 El resultado debería ser lo siguiente:
 
-{
-  "data": [
+	{
+	"data": [
     {
       "available-kubernetes-upgrades": [],
       "cluster-pod-network-options": [
@@ -191,10 +191,9 @@ El resultado debería ser lo siguiente:
       },
       "system-tags": null,
       "vcn-id": "ocid1.vcn.oc1.iad.amaaaaaafioir7iasor7l3u4x6ll47swkyi72oy47ileoj3okcpt2holz62a"
-    }
-  ]
-}
-
+		}
+		]
+	}
      
 
 
