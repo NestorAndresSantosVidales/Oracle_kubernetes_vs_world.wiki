@@ -11,8 +11,8 @@ Con este ejercicio podrás aprender cómo manejar la infrastructura de un cluste
 
 Iniciemos...
 
-Wargame:
-Actualmente tenemos un Cluster de kubernetes  con ip pública desplegado en la infrastructura de Oracle Cloud , el administrador  está de vacaciones y estámos presentando una lentitud en el acceso a las páginas web que están alojadas en este cluster. Tu misión es ingresar a la infrastructura con las credenciales que el administrador ha suministrado por whatsapp y usando comandos Oracle CLI desplegar 1 Pool de nodos adicional en este cluster.
+**Wargame:**
+**Actualmente tenemos un Cluster de kubernetes  con ip pública desplegado en la infrastructura de Oracle Cloud , el administrador  está de vacaciones y estámos presentando una lentitud en el acceso a las páginas web que están alojadas en este cluster. Tu misión es ingresar a la infrastructura con las credenciales que el administrador ha suministrado por whatsapp y usando comandos Oracle CLI desplegar 1 Pool de nodos adicional en este cluster.**
 
 
 Go Go Go Go
@@ -31,8 +31,9 @@ key_file=<path to your private keyfile> # TODO
 
 Llave privada: https://drive.google.com/file/d/16dA_zaK5eYDbnsH6J9di-Sk9bxPMTD_w/view?usp=sharing
 
-3. 
+3. Descarga e instala la herramienta OCI CLI 
 
+Descarga: https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/cliinstall.htm
 
 
 
