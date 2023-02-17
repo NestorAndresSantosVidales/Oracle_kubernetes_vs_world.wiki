@@ -33,7 +33,7 @@ Llave privada: https://drive.google.com/file/d/16dA_zaK5eYDbnsH6J9di-Sk9bxPMTD_w
 
 ![](https://opengraph.githubassets.com/85c71cd83330f6bcd7de8157e48e93e4638c08133529184d5bf6f482cb3e06cd/oracle/oci-cli)
 
-3. Descarga e instala la herramienta OCI CLI 
+3. Descarga e instala la herramienta OCI CLI siguiendo los pasos y abriendo un consola ssh(en linux) o consola power shell(en windows)
 
 Descarga: https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/cliinstall.htm
 
@@ -103,6 +103,101 @@ Te va a pedir una nueva configuración de perfil
 
 Fingerprint: e8:02:b2:74:38:c8:25:c1:29:49:5e:0a:53:7a:b9:04
 Config written to C:\testconfig.txt
+
+
+
+![](https://img.memegenerator.net/instances/65962202.jpg)
+
+
+Para probar si hemos conectado correctamente nuestro OCI CLI con el cluster vamos a ejecutar lo siguiente:
+
+ oci ce cluster list --compartment-id ocid1.compartment.oc1..aaaaaaaatmwo626q7jugpjmnk6crvyzlrzmglzo7sy5egue67noptjrpknea
+
+
+El resultado debería ser lo siguiente:
+
+  {
+  "data": [
+    {
+      "available-kubernetes-upgrades": [],
+      "cluster-pod-network-options": [
+        {
+          "cni-type": "FLANNEL_OVERLAY"
+        }
+      ],
+      "compartment-id": "ocid1.compartment.oc1..aaaaaaaatmwo626q7jugpjmnk6crvyzlrzmglzo7sy5egue67noptjrpknea",
+      "defined-tags": {},
+      "endpoint-config": {
+        "is-public-ip-enabled": true,
+        "nsg-ids": [],
+        "subnet-id": "ocid1.subnet.oc1.iad.aaaaaaaanshqidujoekxb7nktdhxkt6mg4ezfigg7mqz7tj3jfgxze3qk35a"
+      },
+      "endpoints": {
+        "kubernetes": null,
+        "private-endpoint": "10.0.0.2:6443",
+        "public-endpoint": "129.213.181.100:6443",
+        "vcn-hostname-endpoint": "c4mrg5os2pq.sub05d8cfe20.cluster1.oraclevcn.com:6443"
+      },
+      "freeform-tags": {
+        "OKEclusterName": "cluster1"
+      },
+      "id": "ocid1.cluster.oc1.iad.aaaaaaaa4o64evfa3xxlijege5fvgpfnybeyevaq46dgqw3jqc4mrg5os2pq",
+      "image-policy-config": {
+        "is-policy-enabled": false,
+        "key-details": []
+      },
+      "kubernetes-version": "v1.25.4",
+      "lifecycle-details": null,
+      "lifecycle-state": "ACTIVE",
+      "metadata": {
+        "created-by-user-id": "ocid1.saml2idp.oc1..aaaaaaaavaffpse6nw7wql6jqgi3qj5le24z3fld56up342v6mvghm7y3vpq/nestor.santos@oracle.com",
+        "created-by-work-request-id": "ocid1.clustersworkrequest.oc1.iad.aaaaaaaaaiastpqewbv74j6uqburh2mwbvrkunllhw4ztverfweau3v3s7ma",
+        "deleted-by-user-id": null,
+        "deleted-by-work-request-id": null,
+        "time-created": "2023-02-17T13:05:24+00:00",
+        "time-deleted": null,
+        "time-updated": "2023-02-17T13:33:53+00:00",
+        "updated-by-user-id": "ocid1.saml2idp.oc1..aaaaaaaavaffpse6nw7wql6jqgi3qj5le24z3fld56up342v6mvghm7y3vpq/nestor.santos@oracle.com",
+        "updated-by-work-request-id": "ocid1.clustersworkrequest.oc1.iad.aaaaaaaa2yydwor3rmbhe5y65djdcvahziwtf7syxkyhzwveyw63eybaqlba"
+      },
+      "name": "DemoFeb-23-Capacityvs-aws",
+      "options": {
+        "add-ons": {
+          "is-kubernetes-dashboard-enabled": false,
+          "is-tiller-enabled": false
+        },
+        "admission-controller-options": {
+          "is-pod-security-policy-enabled": false
+        },
+        "kubernetes-network-config": {
+          "pods-cidr": "10.244.0.0/16",
+          "services-cidr": "10.96.0.0/16"
+        },
+        "persistent-volume-config": {
+          "defined-tags": {},
+          "freeform-tags": {
+            "OKEclusterName": "cluster1"
+          }
+        },
+        "service-lb-config": {
+          "defined-tags": {},
+          "freeform-tags": {
+            "OKEclusterName": "cluster1"
+          }
+        },
+        "service-lb-subnet-ids": [
+          "ocid1.subnet.oc1.iad.aaaaaaaai6citdrxvnoqtwfqycvkq6t3vthgcvgdbxkpov4yx2qlhhmmv52a"
+        ]
+      },
+      "system-tags": null,
+      "vcn-id": "ocid1.vcn.oc1.iad.amaaaaaafioir7iasor7l3u4x6ll47swkyi72oy47ileoj3okcpt2holz62a"
+    }
+  ]
+  }
+
+
+     
+
 
 
 
