@@ -301,11 +301,8 @@ Ahora que ya tienes toda la información, solo queda crear el nuevo Pool de nodo
     export node_shape=<substitute-value-of-node_shape> 
 
     cluster_id=$(oci ce cluster create --compartment-id $compartment_id --kubernetes-version $kubernetes_version --name $name --vcn-id $vcn_id --query data.id --raw-output)
+    oci ce node-pool create --cluster-id $cluster_id --compartment-id $compartment_id --name $name --node-shape $node_shape
 
-
-Comando:
-
-**oci ce node-pool create --cluster-id $cluster_id --compartment-id $compartment_id --name $name --node-shape $node_shape**
-
+ 
 
 
