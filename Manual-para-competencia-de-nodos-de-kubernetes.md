@@ -3,6 +3,7 @@
 Bienvenido a la competencia de PODS para el racing to the cloud.
 
 Con este ejercicio podrás aprender cómo manejar la infrastructura de un cluster de kubernetes usando el paquete de CLI de Oracle.
+![](https://kubernetes.io/images/kubernetes-horizontal-color.png)
 
 ¿Listos? a jugar y aprender!!...
 
