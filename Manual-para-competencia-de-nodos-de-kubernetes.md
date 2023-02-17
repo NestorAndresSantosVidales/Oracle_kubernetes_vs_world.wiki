@@ -293,18 +293,19 @@ El resultado debería ser el siguiente:
 
 Ahora que ya tienes toda la información, solo queda crear el nuevo Pool de nodos usando la siguiente documentación y los resultados que se dieron de la ejecución de los 2 comandos anteriores:
 
-export compartment_id=<substitute-value-of-compartment_id> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-compartment-id
-    export kubernetes_version=<substitute-value-of-kubernetes_version> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-kubernetes-version
-    export name=<substitute-value-of-name> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-name
-    export vcn_id=<substitute-value-of-vcn_id> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/cluster/create.html#cmdoption-vcn-id
-    export node_shape=<substitute-value-of-node_shape> # https://docs.cloud.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/ce/node-pool/create.html#cmdoption-node-shape
+
+    export compartment_id=<substitute-value-of-compartment_id> 
+    export kubernetes_version=<substitute-value-of-kubernetes_version> 
+    export name=<substitute-value-of-name> 
+    export vcn_id=<substitute-value-of-vcn_id> 
+    export node_shape=<substitute-value-of-node_shape> 
 
     cluster_id=$(oci ce cluster create --compartment-id $compartment_id --kubernetes-version $kubernetes_version --name $name --vcn-id $vcn_id --query data.id --raw-output)
 
 
 Comando:
 
-**    oci ce node-pool create --cluster-id $cluster_id --compartment-id $compartment_id --name $name --node-shape $node_shape**
+**oci ce node-pool create --cluster-id $cluster_id --compartment-id $compartment_id --name $name --node-shape $node_shape**
 
 
 
